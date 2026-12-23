@@ -1,0 +1,67 @@
+name: "BUG: JS Green Redstone Ore"
+description: "Report a problem with JS Green Redstone Ore."
+title: "[BUG: JS Green Redstone Ore] "
+labels:
+  - "bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## JS Green Redstone Ore
+
+        Please check the [project documentation](https://gaming.hmlabs.eu/projects/resourcepacks/js-green-ores/) before opening an issue.
+
+  - type: input
+    id: pack-version
+    attributes:
+      label: "Resource Pack Version"
+      description: "Which version of the resource pack are you using?"
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: "Minecraft Version"
+      placeholder: "e.g. 1.21.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: "What happened?"
+      description: "Describe what is wrong with the resource pack."
+      placeholder: "Describe the issue..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected Behavior"
+      description: "What did you expect to happen?"
+      placeholder: "The ore should..."
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to Reproduce"
+      placeholder: |
+        1. Install the resource pack
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots"
+      description: "Screenshots are highly appreciated for visual issues."
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional Information"
